@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Digest Agent",
+  "agent_id": "6998959fd78da1f9cbad3db3",
+  "description": "Composes and sends a formatted daily digest email summarizing top growing stocks with key metrics and momentum signals after user reviews the analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_sent": "string",
+    "recipient": "string",
+    "subject": "string",
+    "delivery_status": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "email_sent": "sample string",
+    "recipient": "sample string",
+    "subject": "sample string",
+    "delivery_status": "sample string",
+    "message": "sample string"
+  }
+}

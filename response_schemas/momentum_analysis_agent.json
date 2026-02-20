@@ -1,0 +1,43 @@
+{
+  "agent_name": "Momentum Analysis Agent",
+  "agent_type": "text",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "stocks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "stock_name": { "type": "string" },
+            "ticker": { "type": "string" },
+            "current_price": { "type": "string" },
+            "week_52_high": { "type": "string" },
+            "week_52_low": { "type": "string" },
+            "position_in_52w_range": { "type": "string" },
+            "ma_50_day_trend": { "type": "string" },
+            "ma_200_day_trend": { "type": "string" },
+            "volume_trend": { "type": "string" },
+            "relative_strength_vs_nifty": { "type": "string" },
+            "quarterly_price_changes": { "type": "string" },
+            "momentum_score": { "type": "string" },
+            "momentum_signal": { "type": "string" }
+          },
+          "required": [
+            "stock_name", "ticker", "current_price", "week_52_high", "week_52_low",
+            "position_in_52w_range", "ma_50_day_trend", "ma_200_day_trend",
+            "volume_trend", "relative_strength_vs_nifty", "quarterly_price_changes",
+            "momentum_score", "momentum_signal"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "market_overview": { "type": "string" },
+      "analysis_timestamp": { "type": "string" }
+    },
+    "required": ["stocks", "market_overview", "analysis_timestamp"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "agent_name": "Email Digest Agent",
+  "agent_type": "text",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "email_sent": { "type": "string" },
+      "recipient": { "type": "string" },
+      "subject": { "type": "string" },
+      "delivery_status": { "type": "string" },
+      "message": { "type": "string" }
+    },
+    "required": ["email_sent", "recipient", "subject", "delivery_status", "message"],
+    "additionalProperties": false
+  }
+}

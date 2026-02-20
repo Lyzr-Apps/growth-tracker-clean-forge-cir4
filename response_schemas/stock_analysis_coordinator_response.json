@@ -1,0 +1,70 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_id": "69989580fc075eb63c125d7f",
+  "description": "Coordinates sub-agents to research Indian small-cap and mid-cap stocks, aggregates financial metrics with momentum data into a ranked growth analysis",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_stocks": [
+      {
+        "rank": "string",
+        "stock_name": "string",
+        "ticker": "string",
+        "exchange": "string",
+        "sector": "string",
+        "market_cap_category": "string",
+        "current_price": "string",
+        "growth_score": "string",
+        "revenue_growth_yoy": "string",
+        "eps": "string",
+        "eps_trend": "string",
+        "pe_ratio": "string",
+        "debt_to_equity": "string",
+        "roe": "string",
+        "roce": "string",
+        "week_52_high": "string",
+        "week_52_low": "string",
+        "position_in_52w_range": "string",
+        "ma_trend": "string",
+        "volume_trend": "string",
+        "momentum_score": "string",
+        "growth_narrative": "string"
+      }
+    ],
+    "market_summary": "string",
+    "total_stocks_analyzed": "string",
+    "analysis_timestamp": "string"
+  },
+  "example_response": {
+    "ranked_stocks": [
+      {
+        "rank": "sample string",
+        "stock_name": "sample string",
+        "ticker": "sample string",
+        "exchange": "sample string",
+        "sector": "sample string",
+        "market_cap_category": "sample string",
+        "current_price": "sample string",
+        "growth_score": "sample string",
+        "revenue_growth_yoy": "sample string",
+        "eps": "sample string",
+        "eps_trend": "sample string",
+        "pe_ratio": "sample string",
+        "debt_to_equity": "sample string",
+        "roe": "sample string",
+        "roce": "sample string",
+        "week_52_high": "sample string",
+        "week_52_low": "sample string",
+        "position_in_52w_range": "sample string",
+        "ma_trend": "sample string",
+        "volume_trend": "sample string",
+        "momentum_score": "sample string",
+        "growth_narrative": "sample string"
+      }
+    ],
+    "market_summary": "sample string",
+    "total_stocks_analyzed": "sample string",
+    "analysis_timestamp": "sample string"
+  }
+}

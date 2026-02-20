@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "financial_metrics_agent": {
+      "id": "69989566fc075eb63c125d77",
+      "name": "Financial Metrics Agent",
+      "type": "sub-agent"
+    },
+    "momentum_analysis_agent": {
+      "id": "699895665c09fa7c2b5b2de5",
+      "name": "Momentum Analysis Agent",
+      "type": "sub-agent"
+    },
+    "stock_analysis_coordinator": {
+      "id": "69989580fc075eb63c125d7f",
+      "name": "Stock Analysis Coordinator",
+      "type": "manager"
+    },
+    "email_digest_agent": {
+      "id": "6998959fd78da1f9cbad3db3",
+      "name": "Email Digest Agent",
+      "type": "independent"
+    }
+  }
+}

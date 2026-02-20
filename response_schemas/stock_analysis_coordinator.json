@@ -1,0 +1,55 @@
+{
+  "agent_name": "Stock Analysis Coordinator",
+  "agent_type": "text",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "ranked_stocks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "rank": { "type": "string" },
+            "stock_name": { "type": "string" },
+            "ticker": { "type": "string" },
+            "exchange": { "type": "string" },
+            "sector": { "type": "string" },
+            "market_cap_category": { "type": "string" },
+            "current_price": { "type": "string" },
+            "growth_score": { "type": "string" },
+            "revenue_growth_yoy": { "type": "string" },
+            "eps": { "type": "string" },
+            "eps_trend": { "type": "string" },
+            "pe_ratio": { "type": "string" },
+            "debt_to_equity": { "type": "string" },
+            "roe": { "type": "string" },
+            "roce": { "type": "string" },
+            "week_52_high": { "type": "string" },
+            "week_52_low": { "type": "string" },
+            "position_in_52w_range": { "type": "string" },
+            "ma_trend": { "type": "string" },
+            "volume_trend": { "type": "string" },
+            "momentum_score": { "type": "string" },
+            "growth_narrative": { "type": "string" }
+          },
+          "required": [
+            "rank", "stock_name", "ticker", "exchange", "sector",
+            "market_cap_category", "current_price", "growth_score",
+            "revenue_growth_yoy", "eps", "eps_trend", "pe_ratio",
+            "debt_to_equity", "roe", "roce", "week_52_high", "week_52_low",
+            "position_in_52w_range", "ma_trend", "volume_trend",
+            "momentum_score", "growth_narrative"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "market_summary": { "type": "string" },
+      "total_stocks_analyzed": { "type": "string" },
+      "analysis_timestamp": { "type": "string" }
+    },
+    "required": ["ranked_stocks", "market_summary", "total_stocks_analyzed", "analysis_timestamp"],
+    "additionalProperties": false
+  }
+}
